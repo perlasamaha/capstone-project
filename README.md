@@ -7,7 +7,7 @@ by topic and keep a public developer profile.
 Built as the capstone project of the TechTalks Full-Stack Bootcamp with **Next.js 16**, **MongoDB Atlas +
 Mongoose**, **Auth.js** (GitHub + Google) and **Zod**.
 
-**Live demo:** _add the Vercel URL here_
+**Live demo:** https://devcommunity-pi.vercel.app
 
 ## Contents
 
