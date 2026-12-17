@@ -66,7 +66,7 @@ npm install
 
 ### 2. Environment variables
 
-Copy `.env.example` to `.env.local` and fill in the values. `.env.local` is ignored by git; never commit it.
+Create a `.env.local` file in the project root with the variables below. `.env.local` is ignored by git; never commit it.
 
 | Name                 | Description                                                                         |
 | -------------------- | ----------------------------------------------------------------------------------- |
