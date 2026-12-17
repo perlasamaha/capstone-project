@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { SignInButtons } from "@/components/auth/sign-in-buttons";
 import { Card } from "@/components/ui/card";
@@ -20,7 +21,12 @@ export default function SignInPage() {
           <SignInButtons />
         </Suspense>
         <p className="mt-6 text-xs text-muted">
-          We only use your name, email and avatar from the provider to create your profile.
+          We only use your name, email and avatar from the provider to create your profile. See
+          the{" "}
+          <Link href="/privacy" className="text-link hover:underline">
+            privacy policy
+          </Link>
+          .
         </p>
       </Card>
     </div>
